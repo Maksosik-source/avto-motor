@@ -295,4 +295,15 @@ main .container > section,
   margin-right: auto !important;
 }
 
-main *, section * { max-width: 100% !important; }
+
+
+/* Аккуратные отступы по бокам для текстовых карточек на ПК и белые буквы на синих кнопках */
+a.btn, .btn, a.header-cta, a.mm-phone {
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+}
+.page-body .card, .page-body .article {
+  max-width: 960px !important;
+  width: 100% !important;
+  margin: 16px auto !important;
+}
