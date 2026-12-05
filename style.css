@@ -283,3 +283,14 @@ section .container, main .container {
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+/* Центрирование текстовых карточек на всех внутренних страницах */
+main .container > div,
+main .container > article,
+main .container > section,
+.article, .card, .info-card, .text-box, .prose-card {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
