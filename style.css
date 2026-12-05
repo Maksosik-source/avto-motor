@@ -294,3 +294,5 @@ main .container > section,
   margin-left: auto !important;
   margin-right: auto !important;
 }
+
+main *, section * { max-width: 100% !important; }
