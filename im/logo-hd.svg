@@ -1,0 +1,16 @@
+<svg xmlns="http://w3.org" viewBox="0 0 180 64" width="132" height="46">
+  <defs>
+    <linearGradient id="msBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 40 L54 57 L168 38 L56 49 Z" fill="url(#msBlue)"/>
+  <path d="M10 38 L54 59 L170 37 L168 39 L54 61 Z" fill="#EA580C"/>
+  <path d="M22 41 L30 14 L39 14 L46 28 L53 14 L62 14 L70 41 L61 41 L56 25 L49 38 L43 38 L36 25 L31 41 Z" fill="url(#msBlue)" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M84 18 C92 12, 112 11, 124 16 L136 19 C140 20, 141 23, 138 24 L76 24 C73 23, 76 19, 84 18 Z" fill="#EA580C"/>
+  <circle cx="88" cy="24" r="3" fill="#0F172A"/>
+  <circle cx="126" cy="24" r="3" fill="#0F172A"/>
+  <text x="73" y="36" font-family="Arial, sans-serif" font-weight="800" font-size="15.5" letter-spacing="0.8" fill="#0F172A">&#x041E;&#x0422;&#x041E;&#x0420;</text>
+  <text x="58" y="48" font-family="Arial, sans-serif" font-weight="700" font-size="10.5" letter-spacing="2.2" fill="#1D4ED8">&#x0421;&#x0415;&#x0420;&#x0412;&#x0418;&#x0421;</text>
+</svg>
